@@ -56,7 +56,6 @@
           .fgl-foot { font-size: 21px; fill: currentColor; opacity: .72; font-style: italic; }
         </style>
         <text class="fgl-ttl" x="0" y="40">Three layers, seven experiments</text>
-        <text class="fgl-sub" x="0" y="72">Agent-readiness is a vision-fidelity problem.</text>
         <text class="fgl-grp" x="0" y="118">01 &middot; Content: the information your agent actually needs</text>
         <line class="fgl-rail" x1="0" y1="130" x2="1000" y2="130"></line>
         <g>
@@ -118,7 +117,7 @@
       </a>
       <figcaption class="md-typeset">
         <h2>Agent-readiness is a <strong>vision-fidelity problem</strong></h2>
-        <p>An agent-ready organization is built in order of process. You give the agents content, then you constrain them based on a particular worldview, then you cycle through and improve the output. Each layer carries its own experiments, and each experiment has a failure pattern, a procedure, and a description of what passing the bar looks like. All seven run in-house, with the tools and access you already have.
+        <p>An agent-ready organization is built in order of process. You give the agents content, then you constrain them based on a particular worldview, then you cycle through and improve the output. Each layer carries its own experiments, and each experiment has a failure pattern and a procedure that tells you whether you passed.
         </p>
         <ul>
           <li><strong>Content: the information your agent actually needs.</strong> Two experiments, on vision &amp; principles (the tradeoff probe) and vocabulary &amp; contracts (the ten-term diff)</li>
@@ -144,7 +143,7 @@
            aria-labelledby="tdTitle tdDesc"
            font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
         <title id="tdTitle">Towndraft: a five-stage agentic pipeline over a versioned domain model</title>
-        <desc id="tdDesc">Five stages run in order: staged retrieval, verified web research, domain-model extraction and merge, ontology-typed gap-filling, and drafting. A versioned, entity-resolved domain model sits beneath all five as the shared substrate every stage both reads from and writes to, rather than being one stage among five.</desc>
+        <desc id="tdDesc">Five stages run in order: staged retrieval, verified web research, domain-model extraction and merge, ontology-typed gap-filling, and drafting. A versioned, entity-resolved domain model sits beneath all five as the shared substrate every stage reads from and writes to.</desc>
         <style>
           .td-ttl  { font-size: 46px; font-weight: 600; fill: currentColor; }
           .td-sub  { font-size: 28px; fill: currentColor; opacity: .72; }
@@ -209,9 +208,7 @@
         <h2>The framework, <strong>built</strong></h2>
         <p>Towndraft is an agentic pipeline on FastAPI, Next.js, and Supabase with pgvector. Five stages run in sequence: staged retrieval, verified web research, domain-model extraction and merge, ontology-typed gap-filling, and drafting.
         </p>
-        <p>The point worth making explicitly: the agents work from a versioned, entity-resolved domain model, not from raw prompts. The model is not one stage among five. It is the substrate every stage reads from and writes to. That is layer 02 of the field guide, the domain of interest, shipped.
-        </p>
-        <p><em>A framework nobody has built is a thesis. A framework running in production is a practice.</em>
+        <p>The agents work from a versioned, entity-resolved domain model rather than raw prompts. Every stage reads from it and writes back to it. That is layer 02 of the field guide, the domain of interest, shipped.
         </p>
       </figcaption>
     </figure>
@@ -219,7 +216,7 @@
     <figure class="mdx-spotlight__feature">
       <img src="/assets/images/portfolio/towndraft-ui.png" alt="Towndraft interface showing staged progress and a verified report" loading="lazy" width="500">
       <figcaption class="md-typeset">
-        <h2>Agent-ready is <strong>measurable</strong>, not aspirational</h2>
+        <h2>Agent-ready, <strong>in numbers</strong></h2>
         <p>Spec-driven development runs as standard practice: a project constitution agents read on every task, vertical-slice specs with acceptance criteria, and evals from the first agent run rather than after the first incident.
         </p>
         <ul>
@@ -227,7 +224,7 @@
           <li>Prompt versioning and per-stage cost, latency, and degradation telemetry through W&amp;B Weave</li>
           <li>Outcome and trajectory evals, so a regression is caught by instrumentation rather than by a user</li>
         </ul>
-        <p>Every stage is observable, every claim is checkable, and the interface surfaces its own progress and confidence rather than presenting a finished answer with no provenance.
+        <p>The interface surfaces its own progress and confidence instead of presenting a finished answer with no provenance.
         </p>
       </figcaption>
     </figure>
@@ -246,7 +243,7 @@
           <li><strong>The Legibility Build</strong>, a defined project scoped from the audit, where senior specialists close the gaps it found. It integrates with whatever platform you run, and your team owns it after we leave</li>
           <li><strong>Fractional Knowledge Engineering</strong>, a monthly retainer for organizations scaling agent use, where the living ontology needs governance, evals, and architectural development</li>
         </ul>
-        <p>This is not a pivot. Multi-axis metadata at Adobe let a customer land on exactly the right API for their language and their tools. A naming convention at Planet kept satellite imagery identifiable from the ground station all the way to the analyst&rsquo;s workbench. The first developer documentation at Geospan gave a new engineering team a surface it could maintain itself. Same problem each time. Making meaning survive contact with the systems that carry it.
+        <p>Multi-axis metadata at Adobe let a customer land on exactly the right API for their language and their tools. A naming convention at Planet kept satellite imagery identifiable from the ground station all the way to the analyst&rsquo;s workbench. The first developer documentation at Geospan gave a new engineering team a surface it could maintain itself. Same problem each time.
         </p>
         <p><em>allostasis: stability through change</em>
         </p>
