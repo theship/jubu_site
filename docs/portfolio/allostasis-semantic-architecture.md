@@ -29,7 +29,7 @@
         </p>
       </figcaption>
     </figure>
-    <!-- FEATURE 2: THE SIX-LAYER FIELD GUIDE -->
+    <!-- FEATURE 2: THE AGENT-READINESS FIELD GUIDE -->
     <figure class="mdx-spotlight__feature">
       <a href="https://allostasis.ai/agent-readiness"
         tabindex="-1"
@@ -37,83 +37,83 @@
         target="_blank">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1550" role="img"
            style="width:500px;max-width:100%;height:auto;flex:0 1 auto;align-self:flex-start;color:var(--md-typeset-color)"
-           aria-labelledby="sixLayersTitle sixLayersDesc"
+           aria-labelledby="fieldGuideTitle fieldGuideDesc"
            font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
-        <title id="sixLayersTitle">Agent-readiness: three layers, seven experiments</title>
-        <desc id="sixLayersDesc">The three layers of the Allostasis Agent-Readiness Field Guide in process order: content, domain of interest, and operations. Seven experiments run across them, numbered one to seven, each labelled with its procedure.</desc>
+        <title id="fieldGuideTitle">Agent-readiness: three layers, seven experiments</title>
+        <desc id="fieldGuideDesc">The three layers of the Allostasis Agent-Readiness Field Guide in process order: content, domain of interest, and operations. Seven experiments run across them, numbered one to seven, each labelled with its procedure.</desc>
         <style>
-          .sl-ttl  { font-size: 40px; font-weight: 600; fill: currentColor; }
-          .sl-sub  { font-size: 22px; fill: currentColor; opacity: .72; }
-          .sl-grp  { font-size: 21px; font-weight: 600; fill: currentColor; opacity: .62;
+          .fgl-ttl  { font-size: 40px; font-weight: 600; fill: currentColor; }
+          .fgl-sub  { font-size: 22px; fill: currentColor; opacity: .72; }
+          .fgl-grp  { font-size: 21px; font-weight: 600; fill: currentColor; opacity: .62;
                      letter-spacing: .14em; text-transform: uppercase; }
-          .sl-num  { font-size: 30px; font-weight: 700; fill: currentColor; opacity: .38; }
-          .sl-name { font-size: 30px; font-weight: 600; fill: currentColor; }
-          .sl-test { font-size: 23px; fill: currentColor; opacity: .78;
+          .fgl-num  { font-size: 30px; font-weight: 700; fill: currentColor; opacity: .38; }
+          .fgl-name { font-size: 30px; font-weight: 600; fill: currentColor; }
+          .fgl-test { font-size: 23px; fill: currentColor; opacity: .78;
                      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-          .sl-lbl  { font-size: 19px; fill: currentColor; opacity: .55; letter-spacing: .08em; text-transform: uppercase; }
-          .sl-card { fill: currentColor; fill-opacity: .045; stroke: currentColor; stroke-opacity: .30; stroke-width: 1.5; }
-          .sl-rail { stroke: currentColor; stroke-opacity: .22; stroke-width: 1.5; }
-          .sl-foot { font-size: 21px; fill: currentColor; opacity: .72; font-style: italic; }
+          .fgl-lbl  { font-size: 19px; fill: currentColor; opacity: .55; letter-spacing: .08em; text-transform: uppercase; }
+          .fgl-card { fill: currentColor; fill-opacity: .045; stroke: currentColor; stroke-opacity: .30; stroke-width: 1.5; }
+          .fgl-rail { stroke: currentColor; stroke-opacity: .22; stroke-width: 1.5; }
+          .fgl-foot { font-size: 21px; fill: currentColor; opacity: .72; font-style: italic; }
         </style>
-        <text class="sl-ttl" x="0" y="40">Three layers, seven experiments</text>
-        <text class="sl-sub" x="0" y="72">Agent-readiness is a vision-fidelity problem.</text>
-        <text class="sl-grp" x="0" y="118">01 &middot; Content: the information your agent actually needs</text>
-        <line class="sl-rail" x1="0" y1="130" x2="1000" y2="130"></line>
+        <text class="fgl-ttl" x="0" y="40">Three layers, seven experiments</text>
+        <text class="fgl-sub" x="0" y="72">Agent-readiness is a vision-fidelity problem.</text>
+        <text class="fgl-grp" x="0" y="118">01 &middot; Content: the information your agent actually needs</text>
+        <line class="fgl-rail" x1="0" y1="130" x2="1000" y2="130"></line>
         <g>
-          <rect class="sl-card" x="0" y="148" width="1000" height="146" rx="10"></rect>
-          <text class="sl-num"  x="28" y="190">1</text>
-          <text class="sl-name" x="96" y="190">Vision &amp; principles</text>
-          <text class="sl-lbl"  x="96" y="222">procedure</text>
-          <text class="sl-test" x="96" y="256">The tradeoff probe</text>
+          <rect class="fgl-card" x="0" y="148" width="1000" height="146" rx="10"></rect>
+          <text class="fgl-num"  x="28" y="190">1</text>
+          <text class="fgl-name" x="96" y="190">Vision &amp; principles</text>
+          <text class="fgl-lbl"  x="96" y="222">procedure</text>
+          <text class="fgl-test" x="96" y="256">The tradeoff probe</text>
         </g>
         <g>
-          <rect class="sl-card" x="0" y="312" width="1000" height="146" rx="10"></rect>
-          <text class="sl-num"  x="28" y="354">2</text>
-          <text class="sl-name" x="96" y="354">Vocabulary &amp; contracts</text>
-          <text class="sl-lbl"  x="96" y="386">procedure</text>
-          <text class="sl-test" x="96" y="420">The ten-term diff</text>
+          <rect class="fgl-card" x="0" y="312" width="1000" height="146" rx="10"></rect>
+          <text class="fgl-num"  x="28" y="354">2</text>
+          <text class="fgl-name" x="96" y="354">Vocabulary &amp; contracts</text>
+          <text class="fgl-lbl"  x="96" y="386">procedure</text>
+          <text class="fgl-test" x="96" y="420">The ten-term diff</text>
         </g>
-        <text class="sl-grp" x="0" y="512">02 &middot; Domain of interest</text>
-        <line class="sl-rail" x1="0" y1="524" x2="1000" y2="524"></line>
+        <text class="fgl-grp" x="0" y="512">02 &middot; Domain of interest</text>
+        <line class="fgl-rail" x1="0" y1="524" x2="1000" y2="524"></line>
         <g>
-          <rect class="sl-card" x="0" y="542" width="1000" height="146" rx="10"></rect>
-          <text class="sl-num"  x="28" y="584">3</text>
-          <text class="sl-name" x="96" y="584">The domain model as a boundary</text>
-          <text class="sl-lbl"  x="96" y="616">procedure</text>
-          <text class="sl-test" x="96" y="650">The traversal probe</text>
+          <rect class="fgl-card" x="0" y="542" width="1000" height="146" rx="10"></rect>
+          <text class="fgl-num"  x="28" y="584">3</text>
+          <text class="fgl-name" x="96" y="584">The domain model as a boundary</text>
+          <text class="fgl-lbl"  x="96" y="616">procedure</text>
+          <text class="fgl-test" x="96" y="650">The traversal probe</text>
         </g>
-        <text class="sl-grp" x="0" y="742">03 &middot; Operations</text>
-        <line class="sl-rail" x1="0" y1="754" x2="1000" y2="754"></line>
+        <text class="fgl-grp" x="0" y="742">03 &middot; Operations</text>
+        <line class="fgl-rail" x1="0" y1="754" x2="1000" y2="754"></line>
         <g>
-          <rect class="sl-card" x="0" y="772" width="1000" height="146" rx="10"></rect>
-          <text class="sl-num"  x="28" y="814">4</text>
-          <text class="sl-name" x="96" y="814">The deterministic boundary</text>
-          <text class="sl-lbl"  x="96" y="846">procedure</text>
-          <text class="sl-test" x="96" y="880">The misallocation inventory</text>
-        </g>
-        <g>
-          <rect class="sl-card" x="0" y="936" width="1000" height="146" rx="10"></rect>
-          <text class="sl-num"  x="28" y="978">5</text>
-          <text class="sl-name" x="96" y="978">Workflows from observation</text>
-          <text class="sl-lbl"  x="96" y="1010">procedure</text>
-          <text class="sl-test" x="96" y="1044">The cold-start run</text>
+          <rect class="fgl-card" x="0" y="772" width="1000" height="146" rx="10"></rect>
+          <text class="fgl-num"  x="28" y="814">4</text>
+          <text class="fgl-name" x="96" y="814">The deterministic boundary</text>
+          <text class="fgl-lbl"  x="96" y="846">procedure</text>
+          <text class="fgl-test" x="96" y="880">The misallocation inventory</text>
         </g>
         <g>
-          <rect class="sl-card" x="0" y="1100" width="1000" height="146" rx="10"></rect>
-          <text class="sl-num"  x="28" y="1142">6</text>
-          <text class="sl-name" x="96" y="1142">A single owner of judgment</text>
-          <text class="sl-lbl"  x="96" y="1174">procedure</text>
-          <text class="sl-test" x="96" y="1208">The coherence probe</text>
+          <rect class="fgl-card" x="0" y="936" width="1000" height="146" rx="10"></rect>
+          <text class="fgl-num"  x="28" y="978">5</text>
+          <text class="fgl-name" x="96" y="978">Workflows from observation</text>
+          <text class="fgl-lbl"  x="96" y="1010">procedure</text>
+          <text class="fgl-test" x="96" y="1044">The cold-start run</text>
         </g>
         <g>
-          <rect class="sl-card" x="0" y="1264" width="1000" height="146" rx="10"></rect>
-          <text class="sl-num"  x="28" y="1306">7</text>
-          <text class="sl-name" x="96" y="1306">Evals &amp; feedback</text>
-          <text class="sl-lbl"  x="96" y="1338">procedure</text>
-          <text class="sl-test" x="96" y="1372">The silent-failure probe</text>
+          <rect class="fgl-card" x="0" y="1100" width="1000" height="146" rx="10"></rect>
+          <text class="fgl-num"  x="28" y="1142">6</text>
+          <text class="fgl-name" x="96" y="1142">A single owner of judgment</text>
+          <text class="fgl-lbl"  x="96" y="1174">procedure</text>
+          <text class="fgl-test" x="96" y="1208">The coherence probe</text>
         </g>
-        <line class="sl-rail" x1="0" y1="1474" x2="1000" y2="1474"></line>
-        <text class="sl-foot" x="0" y="1510">Built in order of process. Run all seven in-house, with the tools and access you already have.</text>
+        <g>
+          <rect class="fgl-card" x="0" y="1264" width="1000" height="146" rx="10"></rect>
+          <text class="fgl-num"  x="28" y="1306">7</text>
+          <text class="fgl-name" x="96" y="1306">Evals &amp; feedback</text>
+          <text class="fgl-lbl"  x="96" y="1338">procedure</text>
+          <text class="fgl-test" x="96" y="1372">The silent-failure probe</text>
+        </g>
+        <line class="fgl-rail" x1="0" y1="1474" x2="1000" y2="1474"></line>
+        <text class="fgl-foot" x="0" y="1510">Built in order of process. Run all seven in-house, with the tools and access you already have.</text>
       </svg>
       </a>
       <figcaption class="md-typeset">
@@ -237,12 +237,12 @@
         tabindex="-1"
         title="How we engage"
         target="_blank">
-      <img src="/assets/images/portfolio/allostasis-engagements.png" alt="Allostasis engagement models: audit, engagement, and retainer" loading="lazy" width="500">
+      <img src="/assets/images/portfolio/allostasis-engagements.png" alt="Allostasis engagement models: audit, build, and retainer" loading="lazy" width="500">
       </a>
       <figcaption class="md-typeset">
         <h2>Three ways to <strong>engage</strong></h2>
         <ul>
-          <li><strong>The Agent-Readiness Audit</strong>, a fixed-scope, fixed-price diagnostic. You get a diagnostics rubric and the term diff run across your actual systems with every divergence documented, a rescue-count baseline on named workflows, a map of the steps in those workflows that are deterministic but currently left to agent judgment, and three data contracts your leadership needs to approve to unblock the program</li>
+          <li><strong>The Agent-Readiness Audit</strong>, a fixed-scope, fixed-price diagnostic. You get a diagnostics rubric and the term diff run across your actual systems with every divergence documented, a rescue-count baseline on named workflows, and a map of the steps in those workflows that are deterministic but currently left to agent judgment. Last, we name three data contracts your leadership needs to approve to unblock the program</li>
           <li><strong>The Legibility Build</strong>, a defined project scoped from the audit, where senior specialists close the gaps it found. It integrates with whatever platform you run, and your team owns it after we leave</li>
           <li><strong>Fractional Knowledge Engineering</strong>, a monthly retainer for organizations scaling agent use, where the living ontology needs governance, evals, and architectural development</li>
         </ul>
