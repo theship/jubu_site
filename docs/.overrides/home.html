@@ -91,6 +91,18 @@
       animation: 12s drift cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
     }
 
+    /* Dark palette. Geometry is identical to the light set above; only the mark
+       colours change, so the three layers still converge exactly. background-size,
+       -position and the animation are inherited from the rule above. */
+    [data-md-color-scheme="slate"] .box-inner {
+      background-color: #1a1d24;
+      background-image:
+        url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' width='620' height='620'%3e%3cg fill='%231a1d24' stroke='%23aab2c0' stroke-opacity='.52' stroke-width='2.6'%3e%3cg transform='translate(130 130) rotate(-14) scale(1.0)'%3e%3ccircle cx='0' cy='0' r='12'/%3e%3ccircle cx='-56' cy='-50' r='6'/%3e%3ccircle cx='-40' cy='70' r='6'/%3e%3c/g%3e%3cg transform='translate(400 150) rotate(22) scale(0.82)'%3e%3ccircle cx='-62' cy='-34' r='7'/%3e%3ccircle cx='86' cy='44' r='6.5'/%3e%3c/g%3e%3cg transform='translate(200 330) rotate(-105) scale(0.9)'%3e%3ccircle cx='0' cy='0' r='8'/%3e%3c/g%3e%3cg transform='translate(480 400) rotate(128) scale(0.72)'%3e%3ccircle cx='0' cy='0' r='12'/%3e%3ccircle cx='-56' cy='-50' r='6'/%3e%3ccircle cx='-40' cy='70' r='6'/%3e%3c/g%3e%3cg transform='translate(90 500) rotate(63) scale(0.8)'%3e%3ccircle cx='0' cy='0' r='8'/%3e%3c/g%3e%3cg transform='translate(330 530) rotate(-62) scale(0.66)'%3e%3ccircle cx='-62' cy='-34' r='7'/%3e%3ccircle cx='86' cy='44' r='6.5'/%3e%3c/g%3e%3c/g%3e%3c/svg%3e"),
+        url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' width='620' height='620'%3e%3cg fill='%231a1d24' stroke='%23aab2c0' stroke-opacity='.46' stroke-width='2.6'%3e%3cg transform='translate(130 130) rotate(-14) scale(1.0)'%3e%3ccircle cx='52' cy='-42' r='5'/%3e%3c/g%3e%3cg transform='translate(400 150) rotate(22) scale(0.82)'%3e%3ccircle cx='58' cy='-34' r='5'/%3e%3ccircle cx='-90' cy='44' r='4.5'/%3e%3c/g%3e%3cg transform='translate(200 330) rotate(-105) scale(0.9)'%3e%3ccircle cx='48' cy='-46' r='4.5'/%3e%3ccircle cx='-32' cy='64' r='5'/%3e%3c/g%3e%3cg transform='translate(480 400) rotate(128) scale(0.72)'%3e%3ccircle cx='52' cy='-42' r='5'/%3e%3c/g%3e%3cg transform='translate(90 500) rotate(63) scale(0.8)'%3e%3ccircle cx='48' cy='-46' r='4.5'/%3e%3ccircle cx='-32' cy='64' r='5'/%3e%3c/g%3e%3cg transform='translate(330 530) rotate(-62) scale(0.66)'%3e%3ccircle cx='58' cy='-34' r='5'/%3e%3ccircle cx='-90' cy='44' r='4.5'/%3e%3c/g%3e%3c/g%3e%3c/svg%3e"),
+        url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' width='620' height='620'%3e%3cg fill='none' stroke='%23e8ad4d' stroke-opacity='.72' stroke-width='2.4' stroke-linecap='round'%3e%3cg transform='translate(130 130) rotate(-14) scale(1.0)'%3e%3cpath d='M0 0L-56 -50M0 0L52 -42M0 0L-40 70M-56 -50L-40 70'/%3e%3c/g%3e%3cg transform='translate(400 150) rotate(22) scale(0.82)'%3e%3cpath d='M-62 -34L58 -34M58 -34L86 44M86 44L-90 44M-90 44L-62 -34'/%3e%3c/g%3e%3cg transform='translate(200 330) rotate(-105) scale(0.9)'%3e%3cpath d='M0 0L48 -46M0 0L-32 64'/%3e%3c/g%3e%3cg transform='translate(480 400) rotate(128) scale(0.72)'%3e%3cpath d='M0 0L-56 -50M0 0L52 -42M0 0L-40 70M-56 -50L-40 70'/%3e%3c/g%3e%3cg transform='translate(90 500) rotate(63) scale(0.8)'%3e%3cpath d='M0 0L48 -46M0 0L-32 64'/%3e%3c/g%3e%3cg transform='translate(330 530) rotate(-62) scale(0.66)'%3e%3cpath d='M-62 -34L58 -34M58 -34L86 44M86 44L-90 44M-90 44L-62 -34'/%3e%3c/g%3e%3c/g%3e%3c/svg%3e"),
+        url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' width='1600' height='198'%3e%3cdefs%3e%3clinearGradient id='a' x1='50%25' x2='50%25' y1='-10.959%25' y2='100%25'%3e%3cstop stop-color='%232b323c' stop-opacity='.25' offset='0%25'/%3e%3cstop stop-color='%23394552' offset='100%25'/%3e%3c/linearGradient%3e%3c/defs%3e%3cpath fill='url(%23a)' fill-rule='evenodd' d='M.005 121C311 121 409.898-.25 811 0c400 0 500 121 789 121v77H0s.005-48 .005-77z'/%3e%3c/svg%3e");
+    }
+
     /* The three mark layers converge on one scale and one origin, so the field
        resolves into a single legible grid and then stops. The resolution is
        the point, so this runs once rather than looping. */
@@ -117,7 +129,7 @@
        These are fixed dark values, not scheme variables, because the card is
        var(--md-primary-bg-color) = #fff in both palettes. */
     .mdx-hero h1 {
-      color: rgba(0, 0, 0, 0.87);
+      color: rgba(0, 0, 0, 0.87);   /* slate override below */
       font-weight: 300;
       line-height: 1.2;
       margin: 0 auto 0.5em;
@@ -125,7 +137,7 @@
     }
 
     .mdx-hero__subhead {
-      color: rgba(0, 0, 0, 0.62);
+      color: rgba(0, 0, 0, 0.62);   /* slate override below */
       font-weight: 300;
       margin: 0 auto 2em;
       max-width: 34em;
@@ -133,7 +145,7 @@
 
     /* Opaque panel, so the copy never competes with the marks behind it. */
     .mdx-hero__content {
-      background-color: var(--md-primary-bg-color);
+      background-color: #ffffff;    /* slate override below */
       border-radius: 10px;
       box-shadow: 0 2px 20px rgba(0, 0, 0, 0.10);
       max-width: min(48rem, calc(100% - 2rem));
@@ -150,12 +162,26 @@
       background-color: var(--md-primary-fg-color);
     }
 
+    /* Dark palette: the card sits slightly above the field so it still reads
+       as raised, and the type inverts with it. */
+    [data-md-color-scheme="slate"] .mdx-hero__content {
+      background-color: #242831;
+      box-shadow: 0 2px 20px rgba(0, 0, 0, 0.45);
+    }
+    [data-md-color-scheme="slate"] .mdx-hero h1 {
+      color: rgba(255, 255, 255, 0.93);
+    }
+    [data-md-color-scheme="slate"] .mdx-hero__subhead {
+      color: rgba(255, 255, 255, 0.72);
+    }
+
     /* The buttons inherit palette colours, and the secondary ones would render
        light-on-light against the panel under slate. Scoped to the resting state
        so material's hover and focus styles still apply. */
     [data-md-color-scheme="slate"] .mdx-hero__content a.md-button:not(:hover):not(:focus) {
-      color: rgba(0, 0, 0, 0.80);
-      border-color: rgba(0, 0, 0, 0.45);
+      color: rgba(255, 255, 255, 0.92);
+      background-color: rgba(255, 255, 255, 0.07);
+      border-color: rgba(255, 255, 255, 0.38);
     }
     [data-md-color-scheme="slate"] .mdx-hero__content a.md-button--primary:not(:hover):not(:focus) {
       color: var(--md-primary-bg-color);
