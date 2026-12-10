@@ -16,7 +16,7 @@
         <p>Geospan had three decades of patented geospatial imaging technology behind it, applied to roof measurement from 2024 through gSquare, gPro, and gPro xPress. The products served insurance, roofing, and government, with integrations into Verisk/Xactimate, Cotality, and Acculynx, among others. When the engineering team formed, none of it had a developer-facing surface.
         </p>
         <ul>
-          <li>Built the <a href="https://docs.geospan.com" target="_blank">first-generation developer documentation</a> from nothing</li>
+          <li>Built the <a href="https://docs.geospan.com" target="_blank">first-generation developer documentation</a></li>
           <li>Wrote <a href="https://docs.geospan.com/gsquare/examples/" target="_blank">code examples in Python and JavaScript</a> against the live APIs</li>
           <li>Shipped Postman collections, so integration partners could exercise the API before writing a line of their own code</li>
         </ul>
@@ -40,14 +40,14 @@
       </a>
       <figcaption class="md-typeset">
         <h2>Content operations that <strong>outlast the contract</strong></h2>
-        <p>A developer surface is only worth building if someone can keep it alive. Alongside the documentation itself, the engagement delivered the operations around it.
+        <p>The engagement also delivered the operations that keep documentation current after launch.
         </p>
         <ul>
           <li>Redesigned the <a href="https://docs.geospan.com" target="_blank">developer documentation site</a> on the Hugo CMS</li>
           <li>Implemented the <a href="https://support.geospan.com/knowledge" target="_blank">HubSpot Knowledge Base</a> and launched the internal developer experience</li>
           <li>Mentored leadership and engineers in knowledge systems, information architecture, and content operations</li>
         </ul>
-        <p>That last item is the one that matters, because documentation decays without it. By the end of the engagement, the engineering team had a developer surface it could maintain itself.
+        <p>By the end of the engagement the engineering team was maintaining the developer surface without me.
         </p>
         <p>
           <a href="https://support.geospan.com/knowledge"

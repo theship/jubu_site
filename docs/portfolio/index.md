@@ -2,7 +2,7 @@
 <div class="portfolio-overview">
 
 <div class="portfolio-overview-item">
-<h2 class="portfolio-landing-h2"><a href="allostasis-semantic-architecture/">Semantic architecture for agent-ready organizations (Allostasis AI)</a></h2>
+<h2 class="portfolio-landing-h2"><a href="allostasis-semantic-architecture/">Agent-readiness and the vision gap (Allostasis AI)</a></h2>
 <a href="allostasis-semantic-architecture/">
   <img src="../assets/images/portfolio/allostasis_landing_page.png" alt="Allostasis AI Landing Page">
 </a>
