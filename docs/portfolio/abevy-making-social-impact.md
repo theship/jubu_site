@@ -6,7 +6,6 @@
       <!-- PROTO PRODUCTION LABS -->
       <figure class="mdx-spotlight__feature">
       <img src="/assets/images/portfolio/protoproductionlab.png" alt="Proto Production Labs Pitch Deck Splash" loading="lazy" width="500">
-      </a>
       <figcaption class="md-typeset">
         <h2>Proto Production Labs for a <strong>sustainable future</strong></h2>
         <p>Proto Production Labs came about after several material and product designs were thwarted by a lack of manufacturing agility in the United States. The market was ready for disruption in the home and personal product space. Folks wanted products that reflect personal and global biomes living in unity, not in dis-ease. Meanwhile, manufacturing was getting smarter and more agile, making it viable to devote small production lines to validate products made with these new materials and methods.
@@ -23,7 +22,6 @@
       <iframe width="500" height="281.25" src="https://www.youtube.com/embed/N-x-24C38Kk?si=gD5Wdvmz7v9E-5Nq&playlist=N-x-24C38Kk&loop=1" title="MedicareMojo" frameborder="0" allow="accelerometer; autoplay; loop; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
       <figcaption class="md-typeset">
         <h2>Software solutions for <strong>social impact</strong></h2>
-        <p>Abevy, Inc. is a B Corp with the mission of supporting older women in technology. Through each project, teams, formed of women and those who support them, build viable software solutions as well as skills and confidence.
         <p>Abevy, Inc. is a B Corp with the mission of supporting older women in technology. Through each project, teams, formed of women and those who support them, build viable software solutions as well as skills and confidence.
         </p>
         <ul>

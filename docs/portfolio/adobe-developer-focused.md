@@ -24,7 +24,7 @@
         <p>Moving from a content team into developer relations group meant working closer with evangelists, experts, and influencers.</p>
         <ul>
           <li><strong>Managed content</strong> and delivery of articles, tutorials, samples, and videos.</li>
-          <li><strong>Managed relationships</strong> with expert contributors and site visitors.
+          <li><strong>Managed relationships</strong> with expert contributors and site visitors.</li>
         </ul>
       </figcaption>
     </figure>
@@ -39,9 +39,8 @@
           <li><strong>Multi axis controllers for GUI</strong>: With a platform that was serving many product SKUs, we needed to provide just the right interface for each offering, all while maintaining a versioning support matrix. We developed a content pipeline that had a tagging model, post-compilation manipulation, customized documentation generation, and user controls. We were able to serve up just the right content for each product released.</li>
           <li><strong>Continuous improvement</strong>: Used the latest in lean, agile, sigma six, and other measurable process improvement programs.</li>
           <li><strong>Acting product manager</strong>: As my team grew to include documentation managers, I could focus on gathering requirements, developing strategies, and analysing systems, with the ultimate goal of creating the best possible content experience for our customers</li>
-        <ul>
+        </ul>
       </figcaption>
-    </figure>
     </figure>
     <!-- PLATFORM CONTENT -->
     <figure class="mdx-spotlight__feature">
@@ -54,7 +53,7 @@
           <li><strong>Collaboration with design and research</strong>: Contributed to usability and market research, designs, prototypes, and workflows aimed at improving the experience of Adobe developer and enterprise products.</li>
           <li><strong>Innovative products</strong>: Flash Media Server (RTMP, 1-many broadcasting platform), Central (experimental app store), Flash Studio (cross-product integration), Flex Framework (early framework and reusable UI components for building dynamic frontend experiences), are examples of new product lines and technologies we documented.</li>
           <li><strong>Real-life expertise</strong>: Recruited customers from community to contribute content and samples, building a revolving-door of innovation.</li>
-        <ul>
+        </ul>
       </figcaption>
     </figure>
   </div>
