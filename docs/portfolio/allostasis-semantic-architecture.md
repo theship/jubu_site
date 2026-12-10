@@ -2,7 +2,7 @@
   <div class="md-content md-grid" data-md-component="content">
   <div class="md-content__inner">
   <div class="mdx-spotlight">
-      <h1>Semantic Architecture for Agent-Ready Organizations (Allostasis AI)</h1>
+      <h1>Agent-Readiness and the Vision Gap (Allostasis AI)</h1>
       <!-- FEATURE 1: THE VISION GAP -->
       <figure class="mdx-spotlight__feature">
       <a href="https://allostasis.ai"
@@ -13,7 +13,7 @@
       </a>
       <figcaption class="md-typeset">
         <h2>An agent with a vision <strong>performs better</strong></h2>
-        <p>Everything valuable in an organization begins as leadership vision, and realizing it generates data objects everywhere: specs, code, pipelines, CRM records, support threads. Almost none of those objects were designed to carry the vision that produced them, so they drift: the same entity named three ways, definitions current in one system and stale in another, reasoning that lives in someone's head while the object records only the steps.
+        <p>Everything valuable in an organization begins as leadership vision, and realizing it generates data all over the org: specs, code, data pipelines, CRM records, internal messages, support threads. Almost none of those objects were designed to carry the vision that produced them, so they drift: the same entity named three ways, definitions current in one system and stale in another, reasoning that lives in someone's head while the object records only the steps.
         </p>
         <p>Humans absorb that drift with judgment. Agents can't. They act on the objects literally, at scale, and carry every ambiguity into every task downstream. The distance between what leadership means and what the objects say is the <strong>vision gap</strong>. Closing it is architecture work, not transcription work.
         </p>
@@ -33,14 +33,14 @@
     <figure class="mdx-spotlight__feature">
       <a href="https://allostasis.ai/agent-readiness"
         tabindex="-1"
-        title="Organizational legibility: six layers, seven tests"
+        title="How to Confuse Your Agents: the Agent-Readiness Field Guide"
         target="_blank">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1400" role="img"
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1550" role="img"
            style="width:500px;max-width:100%;height:auto;flex:0 1 auto;align-self:flex-start;color:var(--md-typeset-color)"
            aria-labelledby="sixLayersTitle sixLayersDesc"
            font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
-        <title id="sixLayersTitle">Agent-readiness: six layers, seven tests</title>
-        <desc id="sixLayersDesc">The six layers of the Allostasis agent-readiness field guide in process order, grouped into the substrate agents read, three build decisions, and the loop that proves the rest works. Each layer is labelled with its named in-house test.</desc>
+        <title id="sixLayersTitle">Agent-readiness: three layers, seven experiments</title>
+        <desc id="sixLayersDesc">The three layers of the Allostasis Agent-Readiness Field Guide in process order: content, domain of interest, and operations. Seven experiments run across them, numbered one to seven, each labelled with its procedure.</desc>
         <style>
           .sl-ttl  { font-size: 40px; font-weight: 600; fill: currentColor; }
           .sl-sub  { font-size: 22px; fill: currentColor; opacity: .72; }
@@ -55,73 +55,78 @@
           .sl-rail { stroke: currentColor; stroke-opacity: .22; stroke-width: 1.5; }
           .sl-foot { font-size: 21px; fill: currentColor; opacity: .72; font-style: italic; }
         </style>
-        <text class="sl-ttl" x="0" y="40">Six layers, seven tests</text>
-        <text class="sl-sub" x="0" y="72">Agent-readiness is a vision-fidelity problem, not a documentation problem.</text>
-        <text class="sl-grp" x="0" y="128">The substrate: what your agents read</text>
-        <line class="sl-rail" x1="0" y1="140" x2="1000" y2="140"></line>
+        <text class="sl-ttl" x="0" y="40">Three layers, seven experiments</text>
+        <text class="sl-sub" x="0" y="72">Agent-readiness is a vision-fidelity problem.</text>
+        <text class="sl-grp" x="0" y="118">01 &middot; Content: the information your agent actually needs</text>
+        <line class="sl-rail" x1="0" y1="130" x2="1000" y2="130"></line>
         <g>
-          <rect class="sl-card" x="0" y="158" width="1000" height="146" rx="10"></rect>
-          <text class="sl-num"  x="28" y="200">01</text>
-          <text class="sl-name" x="96" y="200">The legible substrate</text>
-          <text class="sl-lbl"  x="96" y="232">tests</text>
-          <text class="sl-test" x="96" y="266">tradeoff-probe</text>
-          <text class="sl-test" x="96" y="294">ten-term-diff</text>
+          <rect class="sl-card" x="0" y="148" width="1000" height="146" rx="10"></rect>
+          <text class="sl-num"  x="28" y="190">1</text>
+          <text class="sl-name" x="96" y="190">Vision &amp; principles</text>
+          <text class="sl-lbl"  x="96" y="222">procedure</text>
+          <text class="sl-test" x="96" y="256">The tradeoff probe</text>
         </g>
         <g>
-          <rect class="sl-card" x="0" y="322" width="1000" height="146" rx="10"></rect>
-          <text class="sl-num"  x="28" y="364">02</text>
-          <text class="sl-name" x="96" y="364">The knowledge graph as domain bounds</text>
-          <text class="sl-lbl"  x="96" y="396">test</text>
-          <text class="sl-test" x="96" y="430">traversal-probe</text>
+          <rect class="sl-card" x="0" y="312" width="1000" height="146" rx="10"></rect>
+          <text class="sl-num"  x="28" y="354">2</text>
+          <text class="sl-name" x="96" y="354">Vocabulary &amp; contracts</text>
+          <text class="sl-lbl"  x="96" y="386">procedure</text>
+          <text class="sl-test" x="96" y="420">The ten-term diff</text>
         </g>
-        <text class="sl-grp" x="0" y="518">The build decisions: auditable properties of how you've organized the work</text>
-        <line class="sl-rail" x1="0" y1="530" x2="1000" y2="530"></line>
+        <text class="sl-grp" x="0" y="512">02 &middot; Domain of interest</text>
+        <line class="sl-rail" x1="0" y1="524" x2="1000" y2="524"></line>
         <g>
-          <rect class="sl-card" x="0" y="548" width="1000" height="146" rx="10"></rect>
-          <text class="sl-num"  x="28" y="590">03</text>
-          <text class="sl-name" x="96" y="590">The deterministic boundary</text>
-          <text class="sl-lbl"  x="96" y="622">test</text>
-          <text class="sl-test" x="96" y="656">misallocation-inventory</text>
+          <rect class="sl-card" x="0" y="542" width="1000" height="146" rx="10"></rect>
+          <text class="sl-num"  x="28" y="584">3</text>
+          <text class="sl-name" x="96" y="584">The domain model as a boundary</text>
+          <text class="sl-lbl"  x="96" y="616">procedure</text>
+          <text class="sl-test" x="96" y="650">The traversal probe</text>
+        </g>
+        <text class="sl-grp" x="0" y="742">03 &middot; Operations</text>
+        <line class="sl-rail" x1="0" y1="754" x2="1000" y2="754"></line>
+        <g>
+          <rect class="sl-card" x="0" y="772" width="1000" height="146" rx="10"></rect>
+          <text class="sl-num"  x="28" y="814">4</text>
+          <text class="sl-name" x="96" y="814">The deterministic boundary</text>
+          <text class="sl-lbl"  x="96" y="846">procedure</text>
+          <text class="sl-test" x="96" y="880">The misallocation inventory</text>
         </g>
         <g>
-          <rect class="sl-card" x="0" y="712" width="1000" height="146" rx="10"></rect>
-          <text class="sl-num"  x="28" y="754">04</text>
-          <text class="sl-name" x="96" y="754">Workflows from observation, not the org chart</text>
-          <text class="sl-lbl"  x="96" y="786">test</text>
-          <text class="sl-test" x="96" y="820">cold-start-run</text>
+          <rect class="sl-card" x="0" y="936" width="1000" height="146" rx="10"></rect>
+          <text class="sl-num"  x="28" y="978">5</text>
+          <text class="sl-name" x="96" y="978">Workflows from observation</text>
+          <text class="sl-lbl"  x="96" y="1010">procedure</text>
+          <text class="sl-test" x="96" y="1044">The cold-start run</text>
         </g>
         <g>
-          <rect class="sl-card" x="0" y="876" width="1000" height="146" rx="10"></rect>
-          <text class="sl-num"  x="28" y="918">05</text>
-          <text class="sl-name" x="96" y="918">A single owner of judgment</text>
-          <text class="sl-lbl"  x="96" y="950">test</text>
-          <text class="sl-test" x="96" y="984">coherence-probe</text>
+          <rect class="sl-card" x="0" y="1100" width="1000" height="146" rx="10"></rect>
+          <text class="sl-num"  x="28" y="1142">6</text>
+          <text class="sl-name" x="96" y="1142">A single owner of judgment</text>
+          <text class="sl-lbl"  x="96" y="1174">procedure</text>
+          <text class="sl-test" x="96" y="1208">The coherence probe</text>
         </g>
-        <text class="sl-grp" x="0" y="1072">The loop: how you know any of it is working</text>
-        <line class="sl-rail" x1="0" y1="1084" x2="1000" y2="1084"></line>
         <g>
-          <rect class="sl-card" x="0" y="1102" width="1000" height="146" rx="10"></rect>
-          <text class="sl-num"  x="28" y="1144">06</text>
-          <text class="sl-name" x="96" y="1144">Evals &amp; feedback</text>
-          <text class="sl-lbl"  x="96" y="1176">test</text>
-          <text class="sl-test" x="96" y="1210">silent-failure-probe</text>
+          <rect class="sl-card" x="0" y="1264" width="1000" height="146" rx="10"></rect>
+          <text class="sl-num"  x="28" y="1306">7</text>
+          <text class="sl-name" x="96" y="1306">Evals &amp; feedback</text>
+          <text class="sl-lbl"  x="96" y="1338">procedure</text>
+          <text class="sl-test" x="96" y="1372">The silent-failure probe</text>
         </g>
-        <line class="sl-rail" x1="0" y1="1300" x2="1000" y2="1300"></line>
-        <text class="sl-foot" x="0" y="1336">Built in process order. Every test runs in-house, with the tools and access you already have.</text>
+        <line class="sl-rail" x1="0" y1="1474" x2="1000" y2="1474"></line>
+        <text class="sl-foot" x="0" y="1510">Built in order of process. Run all seven in-house, with the tools and access you already have.</text>
       </svg>
       </a>
       <figcaption class="md-typeset">
-        <h2>Agent-readiness is a <strong>vision-fidelity problem</strong>, not a documentation problem</h2>
-        <p>An agent-ready organization is built in process order: first the substrate agents read, then three decisions about how the work is organized, then the loop that proves the rest is working. Six layers, seven tests. Every test runs in-house, with the tools and access you already have.
+        <h2>Agent-readiness is a <strong>vision-fidelity problem</strong></h2>
+        <p>An agent-ready organization is built in order of process. You give the agents content, then you constrain them based on a particular worldview, then you cycle through and improve the output. Each layer carries its own experiments, and each experiment has a failure pattern, a procedure, and a description of what passing the bar looks like. All seven run in-house, with the tools and access you already have.
         </p>
         <ul>
-          <li><strong>The legible substrate</strong>, covering vision &amp; principles and vocabulary &amp; contracts. Tested by <code>tradeoff-probe</code> and <code>ten-term-diff</code></li>
-          <li><strong>The knowledge graph as domain bounds</strong>, an explicit, versioned domain model wired in as the boundary of agent investigation. Tested by <code>traversal-probe</code></li>
-          <li><strong>The deterministic boundary</strong>, separating tested machinery from model judgment. Tested by <code>misallocation-inventory</code></li>
-          <li><strong>Workflows from observation, not the org chart</strong>, tested by <code>cold-start-run</code></li>
-          <li><strong>A single owner of judgment</strong>, tested by <code>coherence-probe</code></li>
-          <li><strong>Evals &amp; feedback</strong>, tested by <code>silent-failure-probe</code></li>
+          <li><strong>Content: the information your agent actually needs.</strong> Two experiments, on vision &amp; principles (the tradeoff probe) and vocabulary &amp; contracts (the ten-term diff)</li>
+          <li><strong>Domain of interest.</strong> A dynamic domain model that bounds what your agents may investigate, tested by the traversal probe</li>
+          <li><strong>Operations.</strong> Four experiments, on the deterministic boundary (the misallocation inventory), workflows from observation (the cold-start run), a single owner of judgment (the coherence probe), and evals &amp; feedback (the silent-failure probe)</li>
         </ul>
+        <p><em>Write more docs and agents keep guessing. Carry the vision into the objects, and agents stop needing to.</em>
+        </p>
         <p>
           <a href="https://allostasis.ai/agent-readiness"
             aria-label="Agent-Readiness Field Guide"
@@ -138,8 +143,8 @@
            style="width:500px;max-width:100%;height:auto;flex:0 1 auto;align-self:flex-start;color:var(--md-typeset-color)"
            aria-labelledby="tdTitle tdDesc"
            font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
-        <title id="tdTitle">Towndraft: a five-stage agentic pipeline over a versioned knowledge graph</title>
-        <desc id="tdDesc">Five stages run in order: staged retrieval, verified web research, knowledge-graph extraction and merge, ontology-typed gap-filling, and drafting. A versioned, entity-resolved knowledge graph sits beneath all five as the shared substrate every stage both reads from and writes to, rather than being one stage among five.</desc>
+        <title id="tdTitle">Towndraft: a five-stage agentic pipeline over a versioned domain model</title>
+        <desc id="tdDesc">Five stages run in order: staged retrieval, verified web research, domain-model extraction and merge, ontology-typed gap-filling, and drafting. A versioned, entity-resolved domain model sits beneath all five as the shared substrate every stage both reads from and writes to, rather than being one stage among five.</desc>
         <style>
           .td-ttl  { font-size: 46px; font-weight: 600; fill: currentColor; }
           .td-sub  { font-size: 28px; fill: currentColor; opacity: .72; }
@@ -177,7 +182,7 @@
         <g>
           <rect class="td-box" x="0" y="470" width="1000" height="140" rx="10"></rect>
           <text class="td-num" x="32" y="526">03</text>
-          <text class="td-st"  x="120" y="556">Knowledge-graph extraction &amp; merge</text>
+          <text class="td-st"  x="120" y="556">Domain-model extraction &amp; merge</text>
         </g>
         <path class="td-flow" marker-end="url(#td-ah)" d="M 60 616 L 60 634"></path>
         <g>
@@ -195,16 +200,16 @@
         <text class="td-tag" x="530" y="1020">reads &middot; writes</text>
         <rect class="td-sbox" x="0" y="1050" width="1000" height="170" rx="12"></rect>
         <text class="td-sname" x="32" y="1108">Versioned, entity-resolved</text>
-        <text class="td-sname" x="32" y="1152">knowledge graph</text>
+        <text class="td-sname" x="32" y="1152">domain model</text>
         <text class="td-sdesc" x="32" y="1194">Layer 02 of the field guide, in production.</text>
         <text class="td-foot" x="0" y="1320">A framework nobody has built is a thesis.</text>
         <text class="td-foot" x="0" y="1358">A framework running in production is a practice.</text>
       </svg>
       <figcaption class="md-typeset">
         <h2>The framework, <strong>built</strong></h2>
-        <p>Towndraft is an agentic pipeline on FastAPI, Next.js, and Supabase with pgvector. Five stages run in sequence: staged retrieval, verified web research, knowledge-graph extraction and merge, ontology-typed gap-filling, and drafting.
+        <p>Towndraft is an agentic pipeline on FastAPI, Next.js, and Supabase with pgvector. Five stages run in sequence: staged retrieval, verified web research, domain-model extraction and merge, ontology-typed gap-filling, and drafting.
         </p>
-        <p>The point worth making explicitly: the agents work from a versioned, entity-resolved knowledge graph, not from raw prompts. The graph is not one stage among five. It is the substrate every stage reads from and writes to. That is layer 02 of the field guide, shipped.
+        <p>The point worth making explicitly: the agents work from a versioned, entity-resolved domain model, not from raw prompts. The model is not one stage among five. It is the substrate every stage reads from and writes to. That is layer 02 of the field guide, the domain of interest, shipped.
         </p>
         <p><em>A framework nobody has built is a thesis. A framework running in production is a practice.</em>
         </p>
@@ -237,9 +242,9 @@
       <figcaption class="md-typeset">
         <h2>Three ways to <strong>engage</strong></h2>
         <ul>
-          <li><strong>The Agent-Readiness Audit</strong>, a fixed-scope, fixed-price diagnostic. You get a scored map of all six layers against our rubric (which you keep), the ten-term diff run across your actual systems, a rescue-count baseline on named workflows, a map of which steps in those workflows are deterministic and currently left to agent judgment, and three data contracts your leadership needs to ratify</li>
-          <li><strong>The Semantic Architecture Engagement</strong>, a defined project to close the gaps the audit found. It is scoped from the audit, on whatever platform you already run</li>
-          <li><strong>Fractional Knowledge Engineering</strong>, a monthly retainer for organizations scaling agent use, where the semantic layer needs continuous architecture, governance, and evals</li>
+          <li><strong>The Agent-Readiness Audit</strong>, a fixed-scope, fixed-price diagnostic. You get a diagnostics rubric and the term diff run across your actual systems with every divergence documented, a rescue-count baseline on named workflows, a map of the steps in those workflows that are deterministic but currently left to agent judgment, and three data contracts your leadership needs to approve to unblock the program</li>
+          <li><strong>The Legibility Build</strong>, a defined project scoped from the audit, where senior specialists close the gaps it found. It integrates with whatever platform you run, and your team owns it after we leave</li>
+          <li><strong>Fractional Knowledge Engineering</strong>, a monthly retainer for organizations scaling agent use, where the living ontology needs governance, evals, and architectural development</li>
         </ul>
         <p>This is not a pivot. Multi-axis metadata at Adobe let a customer land on exactly the right API for their language and their tools. A naming convention at Planet kept satellite imagery identifiable from the ground station all the way to the analyst&rsquo;s workbench. The first developer documentation at Geospan gave a new engineering team a surface it could maintain itself. Same problem each time. Making meaning survive contact with the systems that carry it.
         </p>
