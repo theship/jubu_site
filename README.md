@@ -84,9 +84,4 @@ before ever changing that.
 - **`custom.css.map` is stale.** `custom.css` has been hand-edited since the
   last `sass` run, so the map's line numbers are wrong. Running the sass watcher
   once regenerates it. Devtools-only impact.
-- **Two pre-existing markup defects** remain in older portfolio pages: an
-  unclosed `<ul>` in `docs/portfolio/adobe-developer-focused.md` and a stray
-  `</a>` in `docs/portfolio/abevy-making-social-impact.md`.
-- **`docs/portfolio/abevy-making-social-impact.md` has a duplicated paragraph**
-  (the B Corp mission statement appears twice, back to back).
 - **`allostasis-engagements.png`** is no longer referenced by any page.
