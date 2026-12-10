@@ -228,35 +228,6 @@
         </p>
       </figcaption>
     </figure>
-    <!-- FEATURE 5: THREE WAYS TO ENGAGE -->
-    <figure class="mdx-spotlight__feature">
-      <a href="https://allostasis.ai/#engage"
-        tabindex="-1"
-        title="How we engage"
-        target="_blank">
-      <img src="/assets/images/portfolio/allostasis-engagements.png" alt="Allostasis engagement models: audit, build, and retainer" loading="lazy" width="500">
-      </a>
-      <figcaption class="md-typeset">
-        <h2>Three ways to <strong>engage</strong></h2>
-        <ul>
-          <li><strong>The Agent-Readiness Audit</strong>, a fixed-scope, fixed-price diagnostic. You get a diagnostics rubric and the term diff run across your actual systems with every divergence documented, a rescue-count baseline on named workflows, and a map of the steps in those workflows that are deterministic but currently left to agent judgment. Last, we name three data contracts your leadership needs to approve to unblock the program</li>
-          <li><strong>The Legibility Build</strong>, a defined project scoped from the audit, where senior specialists close the gaps it found. It integrates with whatever platform you run, and your team owns it after we leave</li>
-          <li><strong>Fractional Knowledge Engineering</strong>, a monthly retainer for organizations scaling agent use, where the living ontology needs governance, evals, and architectural development</li>
-        </ul>
-        <p>Multi-axis metadata at Adobe let a customer land on exactly the right API for their language and their tools. A naming convention at Planet kept satellite imagery identifiable from the ground station all the way to the analyst&rsquo;s workbench. The first developer documentation at Geospan gave a new engineering team a surface it could maintain itself. Same problem each time.
-        </p>
-        <p><em>allostasis: stability through change</em>
-        </p>
-        <p>
-          <a href="https://allostasis.ai/contact"
-            aria-label="Contact Allostasis AI"
-            target="_blank">
-            <span class="twemoji">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg>
-            </span> Get in touch </a>
-        </p>
-      </figcaption>
-    </figure>
   </div>
   </div>
   </div>
